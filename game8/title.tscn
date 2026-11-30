@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://d4ixnh3ti5u6c"]
+
+[ext_resource type="Script" uid="uid://dhj3h1o81a7if" path="res://title.gd" id="2_3xoar"]
+[ext_resource type="Texture2D" uid="uid://qjrdedoo6177" path="res://img/Tile/タイトル.png" id="2_kpexm"]
+[ext_resource type="PackedScene" uid="uid://6o7fxp26ru0v" path="res://world.tscn" id="res://world.tscn"]
+
+[node name="Title" unique_id=1137961271 instance=ExtResource("res://world.tscn")]
+script = ExtResource("2_3xoar")
+
+[node name="Sprite2D" parent="." index="0" unique_id=1597890546]
+texture = ExtResource("2_kpexm")
+
+[node name="Label" parent="CanvasLayer" parent_id_path=PackedInt32Array(1596799062) index="0" unique_id=358788487]
+offset_left = 663.0
+offset_top = 286.0
+offset_right = 786.0
+offset_bottom = 355.0
+theme_override_font_sizes/font_size = 50
+text = "Start"
+
+[node name="Label2" type="Label" parent="CanvasLayer" parent_id_path=PackedInt32Array(1596799062) index="1" unique_id=1055795570]
+offset_left = 663.0
+offset_top = 361.0
+offset_right = 752.0
+offset_bottom = 430.0
+theme_override_font_sizes/font_size = 50
+text = "Exit"
+
+[node name="ka-soru" type="Label" parent="CanvasLayer" parent_id_path=PackedInt32Array(1596799062) index="2" unique_id=1733844754]
+offset_left = 615.0
+offset_top = 286.0
+offset_right = 655.0
+offset_bottom = 355.0
+theme_override_font_sizes/font_size = 50
+text = ">"
