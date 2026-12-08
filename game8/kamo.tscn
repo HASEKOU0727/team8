@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://brf2wss8u3yxl"]
+
+[ext_resource type="Script" uid="uid://bolvwciafdt6i" path="res://kamo.gd" id="2_d5qw1"]
+[ext_resource type="Texture2D" uid="uid://c6ctdau4eptgc" path="res://img/kamo.png" id="3_0bkdb"]
+[ext_resource type="PackedScene" uid="uid://bpyevpyu03sxt" path="res://actor.tscn" id="res://actor.tscn"]
+
+[node name="Kamo" unique_id=1239789849 instance=ExtResource("res://actor.tscn")]
+script = ExtResource("2_d5qw1")
+
+[node name="Sprite2D" parent="." index="0" unique_id=712688549]
+texture = ExtResource("3_0bkdb")

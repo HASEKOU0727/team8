@@ -21,14 +21,25 @@ script = ExtResource("9_3m0a6")
 [node name="Sprite2D" parent="." index="1" unique_id=1597890546]
 texture = ExtResource("3_asled")
 
-[node name="TARO" parent="." index="3" unique_id=1239789849 instance=ExtResource("res://taro.tscn")]
+[node name="TARO" parent="." index="2" unique_id=1239789849 instance=ExtResource("res://taro.tscn")]
 position = Vector2(197, 257)
 
-[node name="HANAKO" parent="." index="4" unique_id=2041353345 instance=ExtResource("res://hanako.tscn")]
+[node name="TARO2" parent="." index="3" unique_id=1899988912 instance=ExtResource("res://taro.tscn")]
+position = Vector2(197, 257)
+
+[node name="HANAKO2" parent="." index="4" unique_id=2041353345 instance=ExtResource("res://hanako.tscn")]
 position = Vector2(317, 253)
 
-[node name="APPLE" parent="." index="5" unique_id=219125655 instance=ExtResource("res://apple.tscn")]
+[node name="APPLE2" parent="." index="5" unique_id=219125655 instance=ExtResource("res://apple.tscn")]
 position = Vector2(240, 173)
 
-[node name="ORANGE" parent="." index="6" unique_id=1289743445 instance=ExtResource("res://orange.tscn")]
+[node name="ORANGE2" parent="." index="6" unique_id=1289743445 instance=ExtResource("res://orange.tscn")]
 position = Vector2(63, 166)
+
+[node name="HANAKO" parent="." index="7" unique_id=1736240248 instance=ExtResource("res://hanako.tscn")]
+position = Vector2(317, 253)
+
+[node name="APPLE" parent="." index="8" unique_id=529695283 instance=ExtResource("res://apple.tscn")]
+position = Vector2(240, 173)
+
+[node name="ORANGE" parent="." index="9" unique_id=496771406 instance=ExtResource("res://orange.tscn")]
