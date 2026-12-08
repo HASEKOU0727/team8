@@ -20,4 +20,11 @@ func _process(delta: float) -> void:
 			mode=0	#Exitに項目を変更する
 			$"CanvasLayer/ka-soru".position = Vector2(615.0,286.0)
 			
+	if Input.is_action_pressed("enter"):
+		match mode:
+			0:	#スタートボタン#
+				Anten.fade_and_wait_enter("res://Stage_1.tscn")
+				
+			1:	#終わるボタン#
+				get_tree().quit()
 	pass

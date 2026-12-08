@@ -4,8 +4,16 @@
 [ext_resource type="Texture2D" uid="uid://c6ctdau4eptgc" path="res://img/kamo.png" id="3_0bkdb"]
 [ext_resource type="PackedScene" uid="uid://bpyevpyu03sxt" path="res://actor.tscn" id="res://actor.tscn"]
 
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_j2la4"]
+radius = 120.0
+height = 240.0
+
 [node name="Kamo" unique_id=1239789849 instance=ExtResource("res://actor.tscn")]
 script = ExtResource("2_d5qw1")
 
 [node name="Sprite2D" parent="." index="0" unique_id=712688549]
+position = Vector2(224.42, 53.37)
 texture = ExtResource("3_0bkdb")
+
+[node name="CollisionShape2D" parent="." index="1" unique_id=881902376]
+shape = SubResource("CapsuleShape2D_j2la4")

@@ -1,15 +1,19 @@
 [gd_scene format=4 uid="uid://cehronbrwmwr8"]
 
 [ext_resource type="Texture2D" uid="uid://bm7726i8w0787" path="res://img/yokomuki.jpg" id="3_aed8p"]
+[ext_resource type="PackedScene" uid="uid://d4gltjgaa02t7" path="res://Character_KAMO.tscn" id="res://Character_KAMO.tscn"]
 [ext_resource type="PackedScene" uid="uid://g2m0sx1enx0r" path="res://tile_map_layer.tscn" id="res://tile_map_layer.tscn"]
 [ext_resource type="PackedScene" uid="uid://6o7fxp26ru0v" path="res://world.tscn" id="res://world.tscn"]
 
 [node name="World" unique_id=1137961271 instance=ExtResource("res://world.tscn")]
 
 [node name="TileMapLayer" parent="." index="0" unique_id=1749344862 instance=ExtResource("res://tile_map_layer.tscn")]
-tile_map_data = PackedByteArray("AAADAAUAAAABAAEAAAADAAYAAAABAAIAAAAEAAUAAAACAAEAAAAEAAYAAAACAAIAAAAHAAUAAAABAAEAAAAHAAYAAAABAAIAAAAIAAUAAAACAAEAAAAIAAYAAAACAAIAAAACAAYAAAACAAAAAAABAAYAAAACAAAAAAAAAAYAAAABAAAAAAAFAAYAAAACAAAAAAAGAAYAAAACAAAAAAAJAAYAAAACAAAAAAAKAAYAAAACAAAAAAALAAYAAAADAAAAAAA=")
+tile_map_data = PackedByteArray("AAADAAUAAAABAAEAAAADAAYAAAABAAIAAAAEAAUAAAACAAEAAAAEAAYAAAACAAIAAAAHAAUAAAABAAEAAAAHAAYAAAABAAIAAAAIAAUAAAACAAEAAAAIAAYAAAACAAIAAAACAAYAAAACAAAAAAABAAYAAAACAAAAAAAAAAYAAAABAAAAAAAFAAYAAAACAAAAAAAGAAYAAAACAAAAAAAJAAYAAAACAAAAAAAKAAYAAAACAAAAAAALAAYAAAADAAAAAAAFAAUAAAACAAAAAAAGAAUAAAACAAAAAAAGAAQAAAACAAAAAAAFAAQAAAACAAAAAAAFAAMAAAACAAAAAAAGAAMAAAACAAAAAAA=")
 
 [node name="Sprite2D" parent="." index="1" unique_id=1597890546]
 z_index = -1
 scale = Vector2(0.88888884, 0.8035714)
 texture = ExtResource("3_aed8p")
+
+[node name="Kamo" parent="." index="3" unique_id=1122547909 instance=ExtResource("res://Character_KAMO.tscn")]
+position = Vector2(371, 42)
