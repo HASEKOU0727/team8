@@ -11,7 +11,12 @@ config_version=5
 [application]
 
 config/name="Team8"
+run/main_scene="uid://d4ixnh3ti5u6c"
 config/features=PackedStringArray("4.7", "Forward Plus")
+
+[autoload]
+
+Anten="*uid://cfd7f1mxpf7ih"
 
 [display]
 

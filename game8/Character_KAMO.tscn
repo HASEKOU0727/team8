@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://d4gltjgaa02t7"]
+
+[ext_resource type="Script" uid="uid://clw7q5lq4mort" path="res://character_body_2d.gd" id="1_62vfn"]
+[ext_resource type="Texture2D" uid="uid://c6ctdau4eptgc" path="res://img/kamo.png" id="2_j1sh2"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_j2la4"]
+radius = 21.0
+height = 52.0
+
+[node name="Kamo" type="Node2D" unique_id=1122547909]
+
+[node name="CharacterBody2D" type="CharacterBody2D" parent="." unique_id=319370465]
+script = ExtResource("1_62vfn")
+
+[node name="Sprite2D" type="Sprite2D" parent="CharacterBody2D" unique_id=794629787]
+scale = Vector2(0.2, 0.2)
+texture = ExtResource("2_j1sh2")
+offset = Vector2(240, 50)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D" unique_id=1432922596]
+position = Vector2(-1, -4)
+shape = SubResource("CapsuleShape2D_j2la4")
