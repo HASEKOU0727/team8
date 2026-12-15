@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://clw7q5lq4mort" path="res://character_body_2d.gd" id="1_62vfn"]
 [ext_resource type="Texture2D" uid="uid://c6ctdau4eptgc" path="res://img/kamo.png" id="2_j1sh2"]
+[ext_resource type="Script" uid="uid://cwiw8tu5utlwg" path="res://cam_2d.gd" id="3_j1sh2"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_j2la4"]
 radius = 21.0
@@ -16,6 +17,11 @@ script = ExtResource("1_62vfn")
 scale = Vector2(0.2, 0.2)
 texture = ExtResource("2_j1sh2")
 offset = Vector2(240, 50)
+
+[node name="CAM2D" type="Camera2D" parent="CharacterBody2D/Sprite2D" unique_id=1276921283]
+limit_left = 0
+limit_bottom = 450
+script = ExtResource("3_j1sh2")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D" unique_id=1432922596]
 position = Vector2(-1, -4)

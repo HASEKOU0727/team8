@@ -1,0 +1,21 @@
+[gd_scene format=4 uid="uid://0mim1r0fs1ac"]
+
+[ext_resource type="Script" uid="uid://dlaup4bd3fwf7" path="res://test_map_layer.gd" id="2_e3o14"]
+[ext_resource type="Texture2D" uid="uid://cgit0umlnedx5" path="res://img/image.png" id="3_e3o14"]
+[ext_resource type="PackedScene" uid="uid://d4gltjgaa02t7" path="res://Character_KAMO.tscn" id="res://Character_KAMO.tscn"]
+[ext_resource type="PackedScene" uid="uid://g2m0sx1enx0r" path="res://tile_map_layer.tscn" id="res://tile_map_layer.tscn"]
+[ext_resource type="PackedScene" uid="uid://6o7fxp26ru0v" path="res://world.tscn" id="res://world.tscn"]
+
+[node name="World" unique_id=1137961271 instance=ExtResource("res://world.tscn")]
+script = ExtResource("2_e3o14")
+
+[node name="Sprite2D" parent="." index="0" unique_id=1597890546]
+position = Vector2(-2, -183.99998)
+scale = Vector2(1.5363951, 0.9724349)
+texture = ExtResource("3_e3o14")
+
+[node name="TileMapLayer" parent="." index="1" unique_id=1749344862 instance=ExtResource("res://tile_map_layer.tscn")]
+tile_map_data = PackedByteArray("AAAAAAYAAAACAAAAAAABAAYAAAACAAAAAAACAAYAAAACAAAAAAADAAYAAAACAAAAAAAEAAYAAAACAAAAAAAFAAYAAAACAAAAAAAGAAYAAAACAAAAAAAHAAYAAAACAAAAAAAIAAYAAAACAAAAAAAJAAYAAAACAAAAAAAKAAYAAAACAAAAAAAPAAYAAAACAAAAAAAQAAYAAAACAAAAAAALAAYAAAACAAAAAAAMAAYAAAACAAAAAAANAAYAAAACAAAAAAAOAAYAAAACAAAAAAARAAYAAAACAAAAAAASAAYAAAACAAAAAAATAAYAAAACAAAAAAAUAAYAAAACAAAAAAAVAAYAAAACAAAAAAAWAAYAAAACAAAAAAAXAAYAAAACAAAAAAAYAAYAAAACAAAAAAAZAAYAAAACAAAAAAAaAAYAAAACAAAAAAAbAAYAAAACAAAAAAA=")
+
+[node name="Kamo" parent="." index="3" unique_id=1122547909 instance=ExtResource("res://Character_KAMO.tscn")]
+position = Vector2(48, 324)
