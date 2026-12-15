@@ -1,6 +1,9 @@
 [gd_scene format=4 uid="uid://cehronbrwmwr8"]
 
 [ext_resource type="Texture2D" uid="uid://bm7726i8w0787" path="res://img/yokomuki.jpg" id="3_aed8p"]
+[ext_resource type="Texture2D" uid="uid://bbk4hvdw142re" path="res://img/building_house1.png" id="5_7k4vm"]
+[ext_resource type="Script" uid="uid://bhblbxfijiadd" path="res://world.tscn.gd" id="6_ml1oj"]
+[ext_resource type="Script" uid="uid://cutbhpf7iqig6" path="res://area_2d.gd" id="7_pkqqy"]
 [ext_resource type="PackedScene" uid="uid://d4gltjgaa02t7" path="res://Character_KAMO.tscn" id="res://Character_KAMO.tscn"]
 [ext_resource type="PackedScene" uid="uid://g2m0sx1enx0r" path="res://tile_map_layer.tscn" id="res://tile_map_layer.tscn"]
 [ext_resource type="PackedScene" uid="uid://6o7fxp26ru0v" path="res://world.tscn" id="res://world.tscn"]
@@ -17,3 +20,16 @@ texture = ExtResource("3_aed8p")
 
 [node name="Kamo" parent="." index="3" unique_id=1122547909 instance=ExtResource("res://Character_KAMO.tscn")]
 position = Vector2(371, 42)
+
+[node name="building_house1" type="Sprite2D" parent="." index="4" unique_id=1182923924]
+position = Vector2(690, 300)
+texture = ExtResource("5_7k4vm")
+script = ExtResource("6_ml1oj")
+
+[node name="Area2D" type="Area2D" parent="building_house1" index="0" unique_id=1222810665]
+script = ExtResource("7_pkqqy")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="building_house1/Area2D" index="0" unique_id=1595454753]
+polygon = PackedVector2Array(-83, 85, 80, 84, 81, 28, 97, 29, 82, 4, 83, -11, 91, -11, 78, -40, 34, -40, -26, -88, -92, -40, -88, -31, -83, -34, -83, -17, -88, -17, -88, 7, -97, 28, -82, 28)
+
+[connection signal="input_event" from="building_house1/Area2D" to="building_house1" method="_on_area_2d_input_event"]
